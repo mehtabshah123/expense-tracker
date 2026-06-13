@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense List</title>
+</head>
+<body>
+
+<h2>Expense List</h2>
+
+<% expenses.forEach(expense=>{ %>
+
+<div>
+
+<h3><%= expense.title %></h3>
+
+<p>Amount: ₹<%= expense.amount %></p>
+
+<p><%= expense.description %></p>
+
+<a href="/edit/<%= expense._id %>">
+Edit
+</a>
+
+|
+
+<a href="/delete/<%= expense._id %>">
+Delete
+</a>
+
+<hr>
+
+</div>
+
+<% }) %>
+
+<a href="/dashboard">
+Back
+</a>
+
+</body>
+</html>
